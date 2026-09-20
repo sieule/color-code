@@ -4,7 +4,7 @@ A simple, interactive web tool that converts color codes between RGB and HEX for
 
 ## 🚀 Live Demo
 
-Check out the live demo: [https://www.xn--msiu-goa8b.vn/github/color-code](https://www.xn--msiu-goa8b.vn/github/color-code)
+Check out the live demo: [https://www.sieu.io.vn/github/color-code](https://www.sieu.io.vn/github/color-code)
 
 ## ✨ Features
 
