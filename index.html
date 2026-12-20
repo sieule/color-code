@@ -2,26 +2,59 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Chuyển đổi mã màu</title>
     <link rel="shortcut icon" href="/images/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
-    <div class="container">
-        <h1>Chuyển đổi mã màu</h1>
-        <div class="converter">
-            <label for="rgb-input">RGB:</label>
-            <input type="text" id="rgb-input" placeholder="VD: 255, 0, 0">
-            <button id="to-hex">Chuyển sang HEX</button>
-        </div>
-        <div class="converter">
-            <label for="hex-input">HEX:</label>
-            <input type="text" id="hex-input" placeholder="VD: #FF0000">
-            <button id="to-rgb">Chuyển sang RGB</button>
-        </div>
+    <a href="/" class="home-btn" title="Home">
+        <span aria-hidden="true">🏠</span>
+        <span data-i18n="button_home">Về trang chủ</span>
+    </a>
+
+    <div class="lang-selector">
+        <label for="langSelect" data-i18n="lang_label">Ngôn ngữ</label>
+        <select id="langSelect">
+            <option value="vi">Tiếng Việt</option>
+            <option value="en">English</option>
+            <option value="ja">日本語</option>
+        </select>
     </div>
+
+    <main class="container">
+        <h1 data-i18n="heading">Chuyển đổi mã màu</h1>
+
+        <div class="converter">
+            <label for="rgb-input" data-i18n="label_rgb">RGB:</label>
+            <div class="input-with-swatch">
+                <div id="rgb-swatch" class="swatch" aria-hidden="true"></div>
+                <input type="text" id="rgb-input"
+                       inputmode="numeric" autocomplete="off" spellcheck="false"
+                       data-i18n-placeholder="placeholder_rgb"
+                       placeholder="VD: 255, 0, 0">
+            </div>
+            <button id="to-hex" class="btn btn-primary"
+                    data-i18n="button_to_hex">Chuyển sang HEX</button>
+            <div class="field-error"></div>
+        </div>
+
+        <div class="converter">
+            <label for="hex-input" data-i18n="label_hex">HEX:</label>
+            <div class="input-with-swatch">
+                <div id="hex-swatch" class="swatch" aria-hidden="true"></div>
+                <input type="text" id="hex-input"
+                       autocomplete="off" spellcheck="false"
+                       data-i18n-placeholder="placeholder_hex"
+                       placeholder="VD: #FF0000">
+            </div>
+            <button id="to-rgb" class="btn btn-primary"
+                    data-i18n="button_to_rgb">Chuyển sang RGB</button>
+            <div class="field-error"></div>
+        </div>
+    </main>
+
     <script src="script.js"></script>
 </body>
 </html>
